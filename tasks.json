@@ -1,0 +1,24 @@
+{
+  "tasks": [
+    {
+      "id": "3efzw3i",
+      "title": "se",
+      "description": "ddgd",
+      "status": "Pendiente",
+      "difficulty": 3,
+      "dueDate": null,
+      "creationDate": "2025-10-19T23:50:10.421Z",
+      "lastEditedDate": "2025-10-19T23:50:10.421Z"
+    },
+    {
+      "id": "uancvxi",
+      "title": "fgd",
+      "description": "dgdgg",
+      "status": "Pendiente",
+      "difficulty": 3,
+      "dueDate": null,
+      "creationDate": "2025-10-19T23:56:40.225Z",
+      "lastEditedDate": "2025-10-19T23:56:40.225Z"
+    }
+  ]
+}
